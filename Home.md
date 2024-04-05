@@ -1,0 +1,1 @@
+Welcome to the verstka_website_for_high_school_project wiki!
